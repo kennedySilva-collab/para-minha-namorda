@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle, #f2e6d9, #d9bfa3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* efeito escuro cinematic */
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  opacity: 0;
+  pointer-events: none;
+  transition: 1s;
+}
+
+/* container */
+.container {
+  perspective: 1000px;
+}
+
+/* envelope */
+.envelope {
+  width: 300px;
+  height: 200px;
+  background: #e74c3c;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.6s, opacity 0.6s;
+}
+
+.envelope:hover {
+  transform: scale(1.1);
+}
+
+/* tampa */
+.tampa {
+  width: 100%;
+  height: 100%;
+  background: #c0392b;
+  clip-path: polygon(0 0, 100% 0, 50% 50%);
+}
+
+/* efeito zoom */
+.envelope.abrindo {
+  transform: scale(2);
+  opacity: 0;
+}
+
+.overlay.ativo {
+  opacity: 0.7;
+}

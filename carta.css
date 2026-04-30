@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  background: #e6d3b3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Georgia', serif;
+  overflow: hidden;
+}
+
+/* papel */
+.papel {
+  background: #fffdf5;
+  width: 500px;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+  animation: subir 1s ease;
+  z-index: 2;
+}
+
+@keyframes subir {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* corações */
+.coracoes span {
+  position: absolute;
+  color: red;
+  font-size: 20px;
+  animation: subirCoracao 5s linear infinite;
+}
+
+@keyframes subirCoracao {
+  from {
+    transform: translateY(100vh);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-10vh);
+    opacity: 0;
+  }
+}
